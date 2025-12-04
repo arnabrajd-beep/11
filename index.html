@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ff758c, #ffb3c6);
+        font-family: 'Poppins', sans-serif;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 45px;
+        border-radius: 25px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+        animation: fadeIn 2s ease-in-out;
+        width: 80%;
+        max-width: 550px;
+        border: 2px solid rgba(255,255,255,0.3);
+    }
+
+    h1 {
+        font-size: 3rem;
+        color: #fff;
+        animation: glow 2s infinite alternate;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 1.35rem;
+        color: #fff;
+        margin-top: 18px;
+        line-height: 1.8;
+        animation: floatText 4s infinite ease-in-out;
+    }
+
+    /* Glow for heading */
+    @keyframes glow {
+        from { text-shadow: 0 0 15px #ffffff, 0 0 25px #ff6b81; }
+        to { text-shadow: 0 0 30px #ffe6e6, 0 0 40px #ff2e63; }
+    }
+
+    /* Smooth floating text */
+    @keyframes floatText {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0); }
+    }
+
+    /* Fade-in */
+    @keyframes fadeIn {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating hearts improved */
+    .heart {
+        position: absolute;
+        color: #ff4d6d;
+        animation: fall linear infinite;
+        opacity: 0.9;
+    }
+
+    @keyframes fall {
+        0% {
+            transform: translateY(-120px) rotate(0deg);
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(120vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    /* Next Button */
+    .next-btn {
+        margin-top: 30px;
+        padding: 14px 35px;
+        background: #ff3355;
+        color: white;
+        border: none;
+        border-radius: 40px;
+        font-size: 1.3rem;
+        cursor: pointer;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+        transition: 0.3s ease;
+        animation: btnGlow 2s infinite alternate;
+    }
+
+    .next-btn:hover {
+        transform: scale(1.15);
+        background: #ff4d6d;
+    }
+
+    @keyframes btnGlow {
+        from { box-shadow: 0 0 12px #ff6b81; }
+        to { box-shadow: 0 0 25px #ff2e63; }
+    }
+</style>
+</head>
+
+<body>
+
+<script>
+    // Floating Hearts Generator
+    for (let i = 0; i < 30; i++) {
+        let heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 5 + 3) + "s";
+        heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+        document.body.appendChild(heart);
+    }
+</script>
+
+<div class="card">
+    <h1>I'm Really Sorry ❤️🙏</h1>
+
+    <p>
+        I know I hurt you, and it breaks my heart, love 😔💔<br>
+        You are my everything… and I never want to see you upset 💕<br>
+        Please forgive me, my love ❤️<br><br>
+        You are precious, special, and truly irreplaceable to me ✨🌸
+    </p>
+
+    <!-- Next Button -->
+    <button class="next-btn" onclick="window.location.href='next3.html'">
+        Next ➜
+    </button>
+</div>
+
+</body>
+</html>
+
